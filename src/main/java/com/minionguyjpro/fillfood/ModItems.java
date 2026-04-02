@@ -27,7 +27,7 @@ public class ModItems {
             float saturation,
             boolean alwaysEdible,
             MobEffectInstance effect,
-            float effectChance
+            Float effectChance
     ) {}
 
     public static final List<FoodEntry> FOODS = List.of(
@@ -38,6 +38,14 @@ public class ModItems {
                     true,
                     new MobEffectInstance(MobEffects.REGENERATION, 5 * 20, 0),
                     1.0f
+            ),
+            new FoodEntry(
+                    "oreo_cookie",
+                    2,
+                    0.15f,
+                    true,
+                    null,
+                    null
             )
     );
 
@@ -62,7 +70,7 @@ public class ModItems {
         // Build consumable
         Consumable.Builder consumableBuilder = Consumables.defaultFood();
 
-        if (entry.effect() != null) {
+        if (entry.effect() != null && entry.effectChance() != null) {
             consumableBuilder.onConsume(
                     new ApplyStatusEffectsConsumeEffect(entry.effect(), entry.effectChance())
             );
