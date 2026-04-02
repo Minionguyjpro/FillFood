@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 159,
+      "minecraft:walk_one_cm": 132,
+      "minecraft:total_world_time": 186,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 159,
+      "minecraft:time_since_death": 159
+    },
+    "minecraft:used": {
+      "fillfood:banana": 1
+    }
+  },
+  "DataVersion": 4671
+}

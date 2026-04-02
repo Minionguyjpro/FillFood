@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "fillfood:suspicious_substance": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 322,
+      "minecraft:time_since_rest": 316,
+      "minecraft:walk_one_cm": 621,
+      "minecraft:total_world_time": 329,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 278,
+      "minecraft:play_time": 316,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 316
+    }
+  },
+  "DataVersion": 4671
+}

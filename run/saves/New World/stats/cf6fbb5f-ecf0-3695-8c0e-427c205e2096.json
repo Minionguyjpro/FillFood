@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "fillfood:poisonous_apple": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2916,
+      "minecraft:time_since_rest": 504,
+      "minecraft:fall_one_cm": 775,
+      "minecraft:walk_one_cm": 885,
+      "minecraft:total_world_time": 517,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2187,
+      "minecraft:damage_taken": 40,
+      "minecraft:play_time": 504,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 504
+    }
+  },
+  "DataVersion": 4671
+}

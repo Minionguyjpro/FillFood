@@ -1,0 +1,9 @@
+/give @s fillfood:suspicious_substance
+/gamemode survival
+/give @s fillfood:suspicious_substance
+/give @s fillfood:poisonous_apple
+/clear
+/give @s fillfood:poisonous_apple
+/clear
+/give @s fillfood:poisonous_apple
+/give @s fillfood:banana
